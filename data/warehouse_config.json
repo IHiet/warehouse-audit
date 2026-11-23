@@ -1,0 +1,5 @@
+{
+  "warehouse_name": "Склад №1",
+  "min_quantity": 5,
+  "check_negative_stock": true
+}
