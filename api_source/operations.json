@@ -1,0 +1,42 @@
+[
+    {
+        "external_id": "WMS-001",
+        "product_id": 1,
+        "warehouse_id": 1,
+        "operation_type": "receipt",
+        "quantity": "50",
+        "operation_date": "2026-11-26T10:00:00+03:00"
+    },
+    {
+        "external_id": "WMS-002",
+        "product_id": 1,
+        "warehouse_id": 1,
+        "operation_type": "issue",
+        "quantity": "15",
+        "operation_date": "2026-11-26T11:00:00+03:00"
+    },
+    {
+        "external_id": "WMS-003",
+        "product_id": 2,
+        "warehouse_id": 1,
+        "operation_type": "receipt",
+        "quantity": "30",
+        "operation_date": "2026-11-26T12:00:00+03:00"
+    },
+    {
+        "external_id": "WMS-004",
+        "product_id": 4,
+        "warehouse_id": 2,
+        "operation_type": "issue",
+        "quantity": "10",
+        "operation_date": "2026-11-26T13:00:00+03:00"
+    },
+    {
+        "external_id": "WMS-004",
+        "product_id": 4,
+        "warehouse_id": 2,
+        "operation_type": "issue",
+        "quantity": "10",
+        "operation_date": "2026-11-26T13:00:00+03:00"
+    }
+]
