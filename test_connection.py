@@ -1,4 +1,8 @@
+
+"""Проверка подключения к PostgreSQL и выполнения SQL-запросов."""
+
 import psycopg
+
 from database import load_dataframe
 
 
@@ -24,22 +28,23 @@ category_query = """
 
 
 def main():
+    """Проверяет подключение к базе данных и получение результатов запросов."""
     try:
-        # Проверка №1. Складские операции
+        # Проверка №1. Получение складских операций.
         operations_df = load_dataframe(operations_query)
 
         print("\nСкладские операции:")
         print(operations_df.head())
         print("Количество записей:", len(operations_df))
 
-        # Проверка №2. Все товары
+        # Проверка №2. Получение справочника товаров.
         products_df = load_dataframe(products_query)
 
         print("\nВсе товары:")
         print(products_df.head())
         print("Количество записей:", len(products_df))
 
-        # Проверка №3. Активные товары категории №2
+        # Проверка №3. Выполнение параметризованного SQL-запроса.
         category_df = load_dataframe(category_query, (2,))
 
         print("\nАктивные товары категории №2:")

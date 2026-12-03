@@ -21,3 +21,17 @@ reports/
 
 # Учебные упражнения
 /api_practice.py
+
+# Учебные скрипты начальных этапов разработки
+/main.py
+/loaders.py
+/validators.py
+/check_stock.py
+/pandas_cleaning.py
+/pandas_merge.py
+/pandas_practice.py
+/read_config.py
+/tests/test_validators.py
+
+# Учебные наборы данных и конфигурация
+/data/
